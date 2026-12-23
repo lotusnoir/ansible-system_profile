@@ -1,5 +1,5 @@
 ---
-profile_default_file_mode: "0640"
+profile_default_file_mode: "0644"
 
 ### 3 ways to add
 ### 1/ insert block on /etc/profile

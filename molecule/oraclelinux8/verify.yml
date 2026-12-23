@@ -16,6 +16,10 @@
       changed_when: false
       failed_when: "'squid.example.com' not in __check.stdout"
 
+    - name: Check every user can read /etc/profile
+      ansible.builtin.command: 'runuser -u nobody -- test -r /etc/profile'
+      changed_when: false
+
     - name: Check the removed file
       ansible.builtin.command: 'test ! -e /etc/profile.d/test.sh'
       changed_when: false

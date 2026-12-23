@@ -10,7 +10,7 @@
 - name: "Set /etc/profile permissions"
   ansible.builtin.file:
     path: /etc/profile
-    mode: "{{ profile_default_file_mode | default('0640') }}"
+    mode: "{{ profile_default_file_mode | default('0644') }}"
 
 - name: "Validate profile_config entries"
   ansible.builtin.assert:

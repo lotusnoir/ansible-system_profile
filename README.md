@@ -52,7 +52,7 @@ See [variables](/defaults/main.yml) for the full list with raw defaults.
 | Variable | Default | Description |
 |----------|---------|--------------|
 | `profile_files` | undefined | Glob pattern (e.g. `/home/user/profilefiles/*.sh`) of local files copied as-is into `/etc/profile.d/` with `0755` permissions. |
-| `profile_default_file_mode` | `0640` | Default mode of the files deployed by the role. |
+| `profile_default_file_mode` | `0644` | Mode of `/etc/profile`. It must stay readable by all users: otherwise their login shells ignore it (`Permission denied`). |
 
 No internal/OS-specific variables are loaded for this role (no `vars/*.yml` files) — only `galaxy_info` from `meta/main.yml` is consumed by the distribution-support check in `tasks/check.yml`.
 
